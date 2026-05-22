@@ -1,0 +1,36 @@
+{
+  "name": "hospital-ecosystem-platform",
+  "version": "1.0.0",
+  "description": "Enterprise-grade hospital management system",
+  "private": true,
+  "workspaces": [
+    "services/*",
+    "frontend"
+  ],
+  "scripts": {
+    "install-all": "npm install && npm install --workspaces",
+    "dev": "npm run dev --workspaces",
+    "build": "npm run build --workspaces",
+    "test": "npm test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "migrate:latest": "npm run migrate:latest --workspaces",
+    "seed:db": "npm run seed:db --workspaces"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "keywords": [
+    "hospital",
+    "healthcare",
+    "HMS",
+    "EMR",
+    "telemedicine",
+    "microservices"
+  ],
+  "author": "Hospital Tech Team",
+  "license": "PROPRIETARY"
+}
